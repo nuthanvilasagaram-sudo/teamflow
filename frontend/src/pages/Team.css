@@ -1,0 +1,200 @@
+/* Toolbar */
+.team-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .team-search {
+    height: 38px;
+    padding: 0 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 20px;
+    font-size: 13px;
+    width: 260px;
+    max-width: 100%;
+    box-sizing: border-box;
+    outline: none;
+    background: #ffffff;
+    color: #0f172a;
+  }
+  
+  .team-search:focus {
+    border-color: #0d9488;
+  }
+  
+  /* Members Grid */
+  .team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+  }
+  
+  .member-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  }
+  
+  .member-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .member-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #0f172a;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  
+  .member-identity {
+    flex: 1;
+    min-width: 0;
+  }
+  
+  .member-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #0f172a;
+    margin: 0;
+  }
+  
+  .member-title {
+    font-size: 13px;
+    color: #64748b;
+    margin: 2px 0 0;
+  }
+  
+  .member-responsibility {
+    font-size: 13px;
+    color: #475569;
+    line-height: 1.45;
+    margin: 0;
+  }
+  
+  .member-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px;
+    border-top: 1px solid #f1f5f9;
+  }
+  
+  .member-email {
+    font-size: 12px;
+    color: #64748b;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
+  /* Role Badges */
+  .role-badge {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 6px;
+    letter-spacing: 0.03em;
+    flex-shrink: 0;
+  }
+  
+  .role-admin {
+    background: #ccfbf1;
+    color: #0f766e;
+  }
+  
+  .role-member {
+    background: #e0f2fe;
+    color: #0369a1;
+  }
+  
+  .role-viewer {
+    background: #f1f5f9;
+    color: #475569;
+  }
+  
+  /* Roles & Responsibilities Section */
+  .roles-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 8px;
+  }
+  
+  .roles-section__title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+  }
+  
+  .roles-section__subtitle {
+    font-size: 13px;
+    color: #64748b;
+    margin: 4px 0 0;
+  }
+  
+  .roles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+  }
+  
+  .role-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .role-card__top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .role-card__summary {
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+  }
+  
+  .role-card__list {
+    margin: 0;
+    padding-left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+    color: #475569;
+  }
+  
+  .role-preview-note {
+    margin: 0;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    font-size: 12px;
+    color: #475569;
+    line-height: 1.45;
+  }
